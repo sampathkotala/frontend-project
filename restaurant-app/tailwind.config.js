@@ -4,6 +4,7 @@ export default {
     "./index.html",
     "./src/**/*.{js,ts,jsx,tsx}",
   ],
+  // Enable JIT mode for faster builds (default in Tailwind v3+)
   theme: {
     extend: {
       colors: {
