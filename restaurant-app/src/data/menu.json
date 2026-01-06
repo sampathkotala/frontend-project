@@ -1,0 +1,195 @@
+[
+  {
+    "id": 1,
+    "name": "Chicken Biryani",
+    "category": "Food",
+    "price": 220,
+    "description": "Aromatic basmati rice with spiced chicken",
+    "image": "🍛"
+  },
+  {
+    "id": 2,
+    "name": "Mutton Biryani",
+    "category": "Food",
+    "price": 280,
+    "description": "Fragrant rice with tender mutton pieces",
+    "image": "🍖"
+  },
+  {
+    "id": 3,
+    "name": "Veg Biryani",
+    "category": "Food",
+    "price": 180,
+    "description": "Delicious biryani with mixed vegetables",
+    "image": "🥗"
+  },
+  {
+    "id": 4,
+    "name": "Chicken Curry",
+    "category": "Food",
+    "price": 200,
+    "description": "Spicy and flavorful chicken curry",
+    "image": "🍗"
+  },
+  {
+    "id": 5,
+    "name": "Butter Chicken",
+    "category": "Food",
+    "price": 240,
+    "description": "Creamy tomato-based curry with tender chicken",
+    "image": "🍲"
+  },
+  {
+    "id": 6,
+    "name": "Paneer Tikka",
+    "category": "Food",
+    "price": 190,
+    "description": "Grilled paneer cubes with spices",
+    "image": "🧀"
+  },
+  {
+    "id": 7,
+    "name": "Tandoori Roti",
+    "category": "Food",
+    "price": 25,
+    "description": "Freshly baked tandoori roti",
+    "image": "🥖"
+  },
+  {
+    "id": 8,
+    "name": "Garlic Naan",
+    "category": "Food",
+    "price": 45,
+    "description": "Buttery naan with garlic and herbs",
+    "image": "🧄"
+  },
+  {
+    "id": 9,
+    "name": "Dal Makhani",
+    "category": "Food",
+    "price": 160,
+    "description": "Creamy black lentils cooked overnight",
+    "image": "🫘"
+  },
+  {
+    "id": 10,
+    "name": "Chicken Fried Rice",
+    "category": "Food",
+    "price": 180,
+    "description": "Stir-fried rice with chicken and vegetables",
+    "image": "🍚"
+  },
+  {
+    "id": 11,
+    "name": "Chicken Combo",
+    "category": "Combo",
+    "price": 350,
+    "description": "Biryani + Curry + Naan + Raita",
+    "image": "🍱"
+  },
+  {
+    "id": 12,
+    "name": "Veg Combo",
+    "category": "Combo",
+    "price": 280,
+    "description": "Veg Biryani + Dal + Roti + Salad",
+    "image": "🥙"
+  },
+  {
+    "id": 13,
+    "name": "Family Pack",
+    "category": "Combo",
+    "price": 850,
+    "description": "4 Biryanis + 2 Curries + 6 Rotis",
+    "image": "🍽️"
+  },
+  {
+    "id": 14,
+    "name": "Coca Cola",
+    "category": "Beverage",
+    "price": 40,
+    "description": "Chilled soft drink",
+    "image": "🥤"
+  },
+  {
+    "id": 15,
+    "name": "Pepsi",
+    "category": "Beverage",
+    "price": 40,
+    "description": "Refreshing carbonated drink",
+    "image": "🥤"
+  },
+  {
+    "id": 16,
+    "name": "Fresh Lime Soda",
+    "category": "Beverage",
+    "price": 50,
+    "description": "Cooling lime soda with mint",
+    "image": "🍋"
+  },
+  {
+    "id": 17,
+    "name": "Mango Lassi",
+    "category": "Beverage",
+    "price": 60,
+    "description": "Sweet mango yogurt drink",
+    "image": "🥭"
+  },
+  {
+    "id": 18,
+    "name": "Buttermilk",
+    "category": "Beverage",
+    "price": 30,
+    "description": "Traditional spiced buttermilk",
+    "image": "🥛"
+  },
+  {
+    "id": 19,
+    "name": "Orange Juice",
+    "category": "Beverage",
+    "price": 55,
+    "description": "Fresh squeezed orange juice",
+    "image": "🍊"
+  },
+  {
+    "id": 20,
+    "name": "Water Bottle",
+    "category": "Beverage",
+    "price": 20,
+    "description": "1L packaged drinking water",
+    "image": "💧"
+  },
+  {
+    "id": 21,
+    "name": "Chicken Pizza",
+    "category": "Food",
+    "price": 320,
+    "description": "12 inch pizza with chicken topping",
+    "image": "🍕"
+  },
+  {
+    "id": 22,
+    "name": "Margherita Pizza",
+    "category": "Food",
+    "price": 250,
+    "description": "Classic cheese and tomato pizza",
+    "image": "🍕"
+  },
+  {
+    "id": 23,
+    "name": "Chicken Burger",
+    "category": "Food",
+    "price": 150,
+    "description": "Juicy chicken patty with veggies",
+    "image": "🍔"
+  },
+  {
+    "id": 24,
+    "name": "French Fries",
+    "category": "Food",
+    "price": 80,
+    "description": "Crispy golden french fries",
+    "image": "🍟"
+  }
+]
+
